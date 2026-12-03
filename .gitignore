@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+# data and artifacts stay out of git
+data/raw/*
+data/interim/*
+data/processed/*
+models/*.joblib
+reports/*.csv
+reports/*.json
+!.gitkeep
+
+.DS_Store
+kaggle.json
+.env
